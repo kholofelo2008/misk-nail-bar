@@ -11,7 +11,7 @@ const CONFIG = {
   whatsapp: "27661815621",                    // digits only
   phone: "+27 66 181 5621",
   special: "December Special: gel toes + gel hands combo, book before 24 Dec ✨",  // "" to hide
-  demoBanner: true,                           // Kasi Sites demo banner on top
+  demoBanner: false, // Kasi Sites demo banner on top
   kasiWhatsapp: "27664240595",
   ticketPrefix: "KEA",
   // SAMPLE services: swap in Kea's real prices. mins = how long it takes.
@@ -23,7 +23,7 @@ const CONFIG = {
     { name:"Nail art (per set)",   mins:20,  price:50  },
     { name:"Soak-off / removal",   mins:30,  price:80  }
   ],
-  gallery: ["images/nails1.jpeg", "images/nail2.jpeg"],
+  gallery: ["images/kea-nails-5.jpg","images/kea-nails-7.jpg","images/kea-nails-11.jpg","images/kea-nails-2.jpg","images/kea-nails-1.jpg","images/kea-nails-4.jpg","images/kea-nails-9.jpg","images/kea-nails-6.jpg","images/kea-nails-3.jpg","images/kea-nails-8.jpg","images/kea-nails-10.jpg","images/kea-nails-12.jpg"],
   reviews: [
     { text:"My nails lasted three weeks and still looked fresh.", who:"Client, Bela Bela" },
     { text:"Booked on WhatsApp, walked in, no waiting. Love it!", who:"Client" }
