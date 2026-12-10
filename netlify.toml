@@ -1,0 +1,5 @@
+# Plain static site (HTML, CSS and JavaScript) with no package manager or build step.
+# The site files live in docs/ (the folder GitHub Pages served), so Netlify publishes it as-is.
+[build]
+  publish = "docs"
+  command = ""
