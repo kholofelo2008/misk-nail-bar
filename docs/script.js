@@ -16,11 +16,12 @@ const CONFIG = {
   ticketPrefix: "KEA",
   // SAMPLE services: swap in Kea's real prices. mins = how long it takes.
   services: [
-    { name:"Gel overlay (hands)",  mins:60,  price:200 },
-    { name:"Acrylic full set",     mins:90,  price:300 },
-    { name:"Rubber base + colour", mins:60,  price:220 },
-    { name:"Gel toes",             mins:45,  price:180 },
-    { name:"Nail art (per set)",   mins:20,  price:50  },
+    { name:"Gel overlay (hands)",  mins:60,  price:130 },
+    { name:"Acrylic full set",     mins:90,  price:130 },
+    { name:"Rubber base + colour", mins:60,  price:130 },
+    { name:"Gel toes",             mins:45,  price:100 },
+    { name:"Nail art",             mins:20,  price:130  },
+    { name:"Buff & Shine",         mins:20,  price:100  },
     { name:"Soak-off / removal",   mins:30,  price:80  }
   ],
   gallery: ["images/kea-nails-5.jpg","images/kea-nails-7.jpg","images/kea-nails-11.jpg","images/kea-nails-2.jpg","images/kea-nails-1.jpg","images/kea-nails-4.jpg","images/kea-nails-9.jpg","images/kea-nails-6.jpg","images/kea-nails-3.jpg","images/kea-nails-8.jpg","images/kea-nails-10.jpg","images/kea-nails-12.jpg"],
