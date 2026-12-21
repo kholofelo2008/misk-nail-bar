@@ -2,8 +2,8 @@
    Edit ONLY this CONFIG block for each new client.
    ============================================ */
 const CONFIG = {
-  name: "Kea's Nail Bar",
-  tagline: "Want nails that will complement your december outfit??? Come to Kea's nail bar.",
+  name: "Miss K's Nail Bar",
+  tagline: "Want nails that will complement your outfit??? Come to Miss K's nail bar.",
   town: "Bela Bela",
   logo: "",                    // e.g. "images/logo.jpg" (leave "" to hide)
   colors: { brand:"#c2185b", dark:"#880e4f", soft:"#fce4ec" },
