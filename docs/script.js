@@ -2,15 +2,15 @@
    Edit ONLY this CONFIG block for each new client.
    ================================================ */
 const CONFIG = {
-  name: "Kea's Nail Bar",
-  tagline: "December-ready nails that match your outfit. Book in seconds, skip the wait with a ticket.",
+  name: "Miss K's Nail Bar",
+  tagline: "Nails that match your outfit. Book in seconds, skip the wait with a ticket.",
   town: "Bela Bela",
   logo: "",                                   // e.g. "images/logo.jpg"
   colors: { brand:"#c2185b", dark:"#880e4f", soft:"#fce4ec", gold:"#ffd166" },
   rating: "",                                 // e.g. "4.8 ★ from 56 Google reviews"
   whatsapp: "27661815621",                    // digits only
   phone: "+27 66 181 5621",
-  special: "December Special: gel toes + gel hands combo, book before 24 Dec ✨",  // "" to hide
+  special: "",  // "" to hide
   demoBanner: false, // Kasi Sites demo banner on top
   kasiWhatsapp: "27664240595",
   ticketPrefix: "KEA",
@@ -20,11 +20,23 @@ const CONFIG = {
     { name:"Acrylic full set",     mins:90,  price:130 },
     { name:"Rubber base + colour", mins:60,  price:130 },
     { name:"Gel toes",             mins:45,  price:100 },
-    { name:"Nail art",             mins:20,  price:130  },
-    { name:"Buff & Shine",         mins:20,  price:100  },
+    { name:"Nail art",             mins:50,  price:130  },
+    { name:"Buff & Shine",         mins:30,  price:100  },
     { name:"Soak-off / removal",   mins:30,  price:80  }
   ],
-  gallery: ["images/kea-nails-5.jpg","images/kea-nails-7.jpg","images/kea-nails-11.jpg","images/kea-nails-2.jpg","images/kea-nails-1.jpg","images/kea-nails-4.jpg","images/kea-nails-9.jpg","images/kea-nails-6.jpg","images/kea-nails-3.jpg","images/kea-nails-8.jpg","images/kea-nails-10.jpg","images/kea-nails-12.jpg"],
+  gallery: ["images/kea-nails-5.jpg",
+    "images/kea-nails-7.jpg",
+    "images/kea-nails-11.jpg",
+    "images/kea-nails-2.jpg",
+    "images/kea-nails-1.jpg",
+    "images/kea6.jpeg",
+    "images/kea3.jpeg",
+    "images/kea-nails-9.jpg",
+    "images/kea2.jpeg",
+    "images/kea1.jpeg",
+    "images/kea-nails-8.jpg",
+    "",
+    ""],
   reviews: [
     { text:"My nails lasted three weeks and still looked fresh.", who:"Client, Bela Bela" },
     { text:"Booked on WhatsApp, walked in, no waiting. Love it!", who:"Client" }
