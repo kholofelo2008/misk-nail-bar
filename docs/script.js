@@ -34,9 +34,8 @@ const CONFIG = {
     "images/kea-nails-9.jpg",
     "images/kea2.jpeg",
     "images/kea1.jpeg",
-    "images/kea-nails-8.jpg",
-    "",
-    ""],
+    "images/kea-nails-8.jpg"
+    ],
   reviews: [
     { text:"My nails lasted three weeks and still looked fresh.", who:"Client, Bela Bela" },
     { text:"Booked on WhatsApp, walked in, no waiting. Love it!", who:"Client" }
